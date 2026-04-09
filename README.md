@@ -1,6 +1,6 @@
 # Credit-Risk-and-Loan-Lifecycle-Management-Using-SQL
 
-LendLens Analytics is a SQL-based financial data project designed to simulate a retail banking environment. The project focuses on tracking customer loan lifecycles, analyzing repayment behaviors, and identifying high-risk borrowers using advanced relational database techniques.
+ Credit Risk and Loan Lifecycle Management is a SQL-based financial data project designed to simulate a retail banking environment. The project focuses on tracking customer loan lifecycles, analyzing repayment behaviors, and identifying high-risk borrowers using advanced relational database techniques.
 
 By leveraging a dataset of 12,000+ records (Customers, Loans, and Repayments), this project demonstrates the ability to extract actionable business intelligence from raw financial data.
 
